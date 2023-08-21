@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StajyerUdemyCvApp.Entities", "StajyerUdemyCvApp.Entities\StajyerUdemyCvApp.Entities.csproj", "{61DB0034-449A-4105-A3EE-FBAC4F0FC85D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StayjerUdemyCvApp.DataAccess", "StayjerUdemyCvApp.DataAccess\StayjerUdemyCvApp.DataAccess.csproj", "{2D6A0680-8803-4801-9376-2DD4484AF307}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StajyerUdemyCvApp.DTO", "StajyerUdemyCvApp.DTO\StajyerUdemyCvApp.DTO.csproj", "{ABB04F9F-7066-48A0-8379-EC273F4E757A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StajyerUdemyCvApp.Business", "StajyerUdemyCvApp.Business\StajyerUdemyCvApp.Business.csproj", "{82220304-A90F-4D36-8AA2-B75EC3A440E6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "StajyerUdemyCvApp.Web", "StajyerUdemyCvApp.Web\StajyerUdemyCvApp.Web.csproj", "{423CD744-F661-4C89-B1A0-4F55395F9701}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61DB0034-449A-4105-A3EE-FBAC4F0FC85D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61DB0034-449A-4105-A3EE-FBAC4F0FC85D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61DB0034-449A-4105-A3EE-FBAC4F0FC85D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61DB0034-449A-4105-A3EE-FBAC4F0FC85D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2D6A0680-8803-4801-9376-2DD4484AF307}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D6A0680-8803-4801-9376-2DD4484AF307}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D6A0680-8803-4801-9376-2DD4484AF307}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D6A0680-8803-4801-9376-2DD4484AF307}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ABB04F9F-7066-48A0-8379-EC273F4E757A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ABB04F9F-7066-48A0-8379-EC273F4E757A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ABB04F9F-7066-48A0-8379-EC273F4E757A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ABB04F9F-7066-48A0-8379-EC273F4E757A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82220304-A90F-4D36-8AA2-B75EC3A440E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82220304-A90F-4D36-8AA2-B75EC3A440E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82220304-A90F-4D36-8AA2-B75EC3A440E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82220304-A90F-4D36-8AA2-B75EC3A440E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{423CD744-F661-4C89-B1A0-4F55395F9701}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{423CD744-F661-4C89-B1A0-4F55395F9701}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{423CD744-F661-4C89-B1A0-4F55395F9701}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{423CD744-F661-4C89-B1A0-4F55395F9701}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9313D9D-73A9-434D-A595-CB9EE085AC26}
+	EndGlobalSection
+EndGlobal

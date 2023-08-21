@@ -1,0 +1,22 @@
+﻿@using StajyerUdemyCvApp.DTO.DTOs.SkillDtos;
+@model List<SkillListDto>
+
+<section class="resume-section" id="skills">
+    <div class="resume-section-content">
+        <h2 class="mb-5">Beceriler</h2>
+
+        <ul class="fa-ul mb-0">
+
+            @foreach (var skill in Model)
+            {
+                <li>
+                    <span class="fa-li"><i class="fas fa-check"></i></span>
+                    @skill.Description
+                </li>
+                
+            }
+
+
+        </ul>
+    </div>
+</section>

@@ -1,0 +1,14 @@
+﻿@using StajyerUdemyCvApp.DTO.DTOs.InterestDtos;
+@model List<InterestListDto>
+<section class="resume-section" id="interests">
+    <div class="resume-section-content">
+        <h2 class="mb-5">İlgi Alanları</h2>
+        @foreach (var interest in Model)
+        {
+            <p>@interest.Description</p>
+            
+        }
+        
+        
+    </div>
+</section>
