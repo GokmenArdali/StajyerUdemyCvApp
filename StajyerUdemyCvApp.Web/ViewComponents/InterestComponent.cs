@@ -1,7 +1,7 @@
 ﻿using AutoMapper;
 using Microsoft.AspNetCore.Mvc;
 using StajyerUdemyCvApp.Business.Interfaces;
-using StajyerUdemyCvApp.DTO.DTOs.SkillDtos;
+using StajyerUdemyCvApp.DTO.DTOs.InterestDtos;
 using StajyerUdemyCvApp.Entities.Concrete;
 
 namespace StajyerUdemyCvApp.Web.ViewComponents
@@ -18,7 +18,7 @@ namespace StajyerUdemyCvApp.Web.ViewComponents
 
         public IViewComponentResult Invoke()
         {
-            return View(_mapper.Map<List<SkillListDto>>(_genericInterestService.GetAll()));
+            return View(_mapper.Map<List<InterestListDto>>(_genericInterestService.GetAll()));
         }
     }
 }
